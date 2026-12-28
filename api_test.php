@@ -15,5 +15,6 @@ $system_status = [
     'message' => 'Persekitaran pembangunan sedia digunakan.', 
     'time'    => date('d/m/Y H:i:s'), 
 ]; 
+
 http_response_code(200); 
 echo json_encode($system_status, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
